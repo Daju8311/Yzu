@@ -1,0 +1,12 @@
+C++ is a powerful language.
+
+
+It supports functions and arrays.
+
+
+Files can store data.
+
+
+Programs can read and write files.
+
+Practice makes programming easier. 
